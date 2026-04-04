@@ -1,0 +1,8 @@
+Model,Accuracy,F1 Score
+Stage Predictor,0.8824,0.881
+Relief: Aloeverajuice,0.68,0.5505
+Relief: Cardio,0.6667,0.5333
+Relief: Cinnamonwater,0.5938,0.4424
+Relief: Fenugreekseeds,0.6098,0.4619
+Relief: Turmericmilk,0.6667,0.5333
+Relief: Yoga,0.7091,0.5884

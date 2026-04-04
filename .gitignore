@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.db
+.env
+.ipynb_checkpoints
+.DS_Store
+.expo/
+android/
+ios/
+dist/
+build/
+*.log
+docs/*.log
+figures/*.png
+
+# datasets_sample included fully as per request
+
